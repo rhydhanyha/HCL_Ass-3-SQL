@@ -1,0 +1,19 @@
+DROP TABLE IF EXISTS employees;
+
+CREATE TABLE employees (
+    employee_id INT,
+    employee_name VARCHAR(100),
+    department VARCHAR(50),
+    salary INT
+);
+
+INSERT INTO employees VALUES
+(201, 'Anitha', 'IT', 55000),
+(202, 'Bala', 'HR', 45000),
+(203, 'Deepak', 'Finance', 60000),
+(204, 'Kavya', 'Sales', 48000),
+(205, 'Naveen', 'IT', 52000);
+
+SELECT employee_name, department, salary
+FROM employees
+WHERE department IN ('IT', 'Finance');
